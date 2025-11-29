@@ -3,9 +3,7 @@
   <p>
     A student currently pursuing a Master's in <strong> Applied Mathematics & Statistics</strong> at <strong>École Polytechnique (IP Paris)</strong>.
   </p>
-  <p>
-    I am passionate about developing and deploying robust algorithmic strategies by applying statistical modeling and deep learning to financial market data.
-  </p>
+
 
   <p>
     <a href="https://www.linkedin.com/in/CameronMouangue/">
