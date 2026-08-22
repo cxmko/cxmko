@@ -1,79 +1,36 @@
 <div align="center">
-  <h1>Hi, I'm Cameron Mouangue 👋</h1>
-  <p>
-    A student currently pursuing a Master's in <strong> Applied Mathematics & Statistics</strong> at <strong>École Polytechnique (IP Paris)</strong>.
-  </p>
 
+# Cameron Mouangue
 
-  <p>
-    <a href="https://www.linkedin.com/in/CameronMouangue/">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-    </a>
-    <a href="mailto:cam.mouangue@gmail.com">
-      <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-    </a>
-  </p>
+**Applied Mathematics & Statistics** · École Polytechnique (IP Paris)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/CameronMouangue/)
+[![Email](https://img.shields.io/badge/Email-000000?style=flat-square&logo=gmail&logoColor=white)](mailto:cam.mouangue@gmail.com)
+
 </div>
 
 ---
 
-## 🛠️ Tech Stack & Skills
+Graduate student working on machine learning, mostly on problems that come from markets and sequential decision-making under uncertainty. Most of the projects below sit somewhere between "compete on a leaderboard" and "check that the method actually holds up."
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit-learn"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/Numpy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="Numpy"/>
-  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
-  <br>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-</p>
+**Focus areas:** market microstructure & optimal execution · reinforcement learning for control · statistical arbitrage · high-dimensional inference
 
----
+## Stack
 
-## 🚀 Pinned Projects
+**Languages**  ![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-000000?style=flat-square&logo=r&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-000000?style=flat-square&logo=postgresql&logoColor=white) ![C](https://img.shields.io/badge/C-000000?style=flat-square&logo=c&logoColor=white)
 
-Here are some of the projects I'm most proud of. They showcase my skills in machine learning, financial modeling, MLOps, and competitive data science.
+**ML / Data**  ![PyTorch](https://img.shields.io/badge/PyTorch-000000?style=flat-square&logo=pytorch&logoColor=white) ![scikit--learn](https://img.shields.io/badge/scikit--learn-000000?style=flat-square&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-000000?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-000000?style=flat-square&logo=numpy&logoColor=white)
 
-| Project                                                                | Description                                                                                                                                     | Key Technologies                                                    |
-| ---------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------- |
-| 🥇 **[BNP Paribas Fraud Detection][BNP]** | **1st Place** solution for a competitive challenge, detecting fraud in transaction data with a PR-AUC score of **0.3507**.                            | `XGBoost`, `Scikit-learn`, `Pandas`, `Feature Engineering`            |
-| 📈 **[S&P 500 Price Prediction][SP500]** | Time-series forecasting of the S&P 500 index using LSTM & CNN models with wavelet denoising and a backtesting simulator.                        | `PyTorch`, `LSTMs`, `CNNs`, `Time-Series`, `Wavelets`                 |
-| ☁️ **[Algorithmic Trading Deployment Platform][Deploy]** | A cloud-native platform for deploying trading strategies, featuring IaC, containerization, and automated CI/CD pipelines.                        | `AWS`, `Terraform`, `Docker`, `GitHub Actions`                        |
-| 🧠 **[Optimal Budget Rejection Sampling w/ GANs][OBRS]** | Implemented the OBRS algorithm (AISTATS 2024) to improve GAN sample quality, boosting recall by **185%** and precision by **69%**.                      | `PyTorch`, `GANs`, `Deep Learning Theory`, `Statistics`             |
-| 🏡 **[French Housing Price Prediction][ENS]** | A regression model to estimate real estate prices from tabular data, achieving a **29.7 MAPE** and laying groundwork for a multimodal approach. | `Random Forest`, `XGBoost`, `Interpretability`, `Regression`        |
-| 🛡️ **[Adversarial Attacks on NNs][Adversarial]** | Implemented FGSM and PGD attacks to study neural network vulnerabilities on the CIFAR10 dataset.                                          | `PyTorch`, `Computer Vision`, `ResNet`, `Model Robustness`          |
-| 💸 **[Best Odds Arbitrage Calculator][Arbitrage]** | A Python tool that scrapes betting sites to find arbitrage opportunities, calculating optimal bet distributions to maximize gains from welcome bonuses. | `Python`, `Web Scraping`, `Optimization` |
-| 🧩 **[Jane Street Puzzles][Puzzles]** | A repository containing my solutions to the challenging monthly mathematical and computational puzzles from the quantitative trading firm Jane Street. | `Python`, `Algorithms`, `Problem-Solving` |
+**Tools**  ![Docker](https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-000000?style=flat-square&logo=linux&logoColor=white)
 
+## Selected Work
 
-[BNP]: https://github.com/cxmko/BNP-Paribas-Fraud-Detection
-[SP500]: https://github.com/cxmko/SP500-Price-Prediction
-[Deploy]: https://github.com/cxmko/trading-strategy-deploy
-[OBRS]: https://github.com/cxmko/Deep-Learning-Final-Project
-[ENS]: https://github.com/cxmko/ENS-House-Price-Prediction
-[Adversarial]: https://github.com/cxmko/Adversarial-attacks
-[Arbitrage]: https://github.com/cxmko/Best-Odds-Calculator
-[Puzzles]: https://github.com/cxmko/Jane-street-puzzles
-
----
-
-## 🌱 What I'm Focused On
-
-I am continuously deepening my expertise at the intersection of technology and finance. Currently, I am:
--   Conducting my **Research Internship at Observatoire de Paris-PSL**, where I am developing models for astrophysical trajectories using large-scale space mission data. 
--   Exploring advanced topics like **high-frequency data analysis**, and **Deep Learning** for trading applications.
--   Contributing to student-led AI and blockchain communities, **KRYPTOSPHERE & ALIAS**, where I help organize events and mentor junior students. 
-
-<br>
-
-
-
+| Project | Summary | Stack |
+|---|---|---|
+| **[BNP Paribas Fraud Detection](https://github.com/cxmko/BNP-Paribas-Fraud-Detection)** | **1st place** in a fraud-detection competition on transaction data (PR-AUC 0.3507), via targeted feature engineering. | XGBoost, scikit-learn, Pandas |
+| **[Optimal Trade Execution with DRL](https://github.com/cxmko/rl-trade-execution)** | PPO agent that learns to execute large crypto orders while minimizing implementation shortfall and market impact. | PyTorch, RL, Time-Series |
+| **[S&P 500 Price Prediction](https://github.com/cxmko/SP500-Price-Prediction)** | LSTM/CNN forecasting on the S&P 500 with wavelet denoising and a full backtesting simulator. | PyTorch, LSTM, CNN |
+| **[OBRS for GANs](https://github.com/cxmko/Deep-Learning-Final-Project)** | Reimplementation of the OBRS algorithm (AISTATS 2024); improved GAN sample recall by 185% and precision by 69%. | PyTorch, GANs, Statistics |
+| **[French Housing Price Prediction](https://github.com/cxmko/ENS-House-Price-Prediction)** | Regression on tabular real-estate data (29.7 MAPE), built as groundwork for a multimodal extension. | Random Forest, XGBoost |
+| **[Odds Arbitrage Calculator](https://github.com/cxmko/Best-Odds-Calculator)** | Scrapes betting markets for mispriced odds and solves for the stake split that guarantees a profit. | Python, Web Scraping |
+| **[Jane Street Puzzles](https://github.com/cxmko/Jane-street-puzzles)** | Solutions to Jane Street's monthly quantitative puzzles. | Python, Algorithms |
